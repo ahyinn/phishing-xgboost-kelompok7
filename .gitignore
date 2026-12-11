@@ -1,5 +1,11 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
-.venv/
-.DS_Store
+referensi_berbayar/
+# Data mentah (>50 MB, jangan di-commit; unduh dari UCI, lihat README dan colab/)
+data/raw/*.csv
+data/raw/*.zip
+# Rahasia
+*.token
+.env
+docs/catatan_makalah.docx

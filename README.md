@@ -16,7 +16,7 @@ Kelompok 7 (Makloni). Ketua: Muhammad Fadhila Arifin (2401020012).
 ## Ringkasan
 Klasifikasi biner Phishing vs Legitimate. Metode utama: XGBoost. Baseline: Logistic Regression.
 Metrik utama: Recall kelas Phishing (label 0 = Phishing, 1 = Legitimate).
-Status: Tahap 1 (belum ada hasil model).
+Status: Tahap 3 (pemodelan; hasil model diisi dari notebook, belum ada di README).
 
 ## Dataset
 - Nama: PhiUSIIL Phishing URL Dataset (UCI Machine Learning Repository, dataset 967)
@@ -29,4 +29,7 @@ Status: Tahap 1 (belum ada hasil model).
 data/raw, data/processed, docs, notebooks, src, models, reports/figures, reports/tables
 
 ## Cara menjalankan
-Diisi di Tahap 4 (urutan notebook, versi Python, `pip install -r requirements.txt`).
+Sementara (final di Tahap 4): `pip install -r requirements.txt`; letakkan CSV di `data/raw/`; jalankan notebook berurutan 01, 02a, 02b (Aldi, membuat split), lalu 02c-02e; Tahap 3 berurutan: 03a dan 03b (paralel), 03c (butuh `models/xgb_best.joblib`), 03d (butuh `fitur_terpilih.csv`), 03e (terakhir).
+
+## Colab dan GitHub
+Peluncur Colab tiap anggota ada di `colab/`; cara memakainya dan daftar berkas yang di-push ada di `docs/PANDUAN_COLAB_GITHUB.md`.
