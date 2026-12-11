@@ -1,0 +1,57 @@
+nama_kolom,tipe,kelompok,deskripsi,sumber_deskripsi,diperiksa_oleh,status
+FILENAME,object,teks,Nama berkas lokal tempat HTML halaman disimpan saat pengunduhan; diabaikan dalam pemodelan.,catatan_makalah.docx -> makalah Section 3.1.1 hlm. 5; UCI,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+URL,object,teks,Alamat lengkap situs web yang diekstraksi fiturnya.,catatan_makalah.docx -> makalah Section 3.1 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+URLLength,int64,struktur URL,Panjang total karakter URL.,catatan_makalah.docx -> makalah Section 3.1.2 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+Domain,object,teks,Nama domain dari URL.,perkiraan dari nama kolom dan konteks; makalah memakai RootDomain(URL) di Algorithm 1 hlm. 7 tetapi tidak menjelaskan kolom ini terpisah,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+DomainLength,int64,struktur URL,Panjang nama domain.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+IsDomainIP,int64,struktur URL,0/1: URL memakai alamat IP langsung sebagai pengganti nama domain.,catatan_makalah.docx -> makalah Section 3.1.2 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+TLD,object,teks,"Ekstensi domain tingkat atas (misalnya com, org). Juga kelompok struktur URL.",catatan_makalah.docx -> makalah Section 1 hlm. 2; Section 3.1.2 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+URLSimilarityIndex,float64,turunan,Indeks kemiripan (0-100) URL dengan daftar 10 juta URL legitimate (Open PageRank).,catatan_makalah.docx -> makalah Section 4.1 Eq. (2) hlm. 7; Algorithm 2 hlm. 8,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+CharContinuationRate,float64,turunan,"Jumlah panjang urutan beruntun terpanjang tiap jenis karakter (huruf, digit, khusus) dibagi panjang URL.",catatan_makalah.docx -> makalah Section 3.1.4 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+TLDLegitimateProb,float64,turunan,Frekuensi TLD URL terhadap seluruh TLD pada 10 juta situs teratas.,catatan_makalah.docx -> makalah Section 3.1.4 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+URLCharProb,float64,turunan,Rata-rata probabilitas karakter alfanumerik URL menurut distribusi 10 juta URL legitimate.,catatan_makalah.docx -> makalah Section 3.1.4 Eq. (1) hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+TLDLength,int64,struktur URL,Panjang TLD.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfSubDomain,int64,struktur URL,Jumlah subdomain sebelum domain utama.,catatan_makalah.docx -> makalah Section 1 hlm. 2; Section 3.1.2 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasObfuscation,int64,struktur URL,0/1: URL mengandung karakter tersamar.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfObfuscatedChar,int64,struktur URL,"Jumlah karakter tersamar di URL (misalnya percent-encoding, simbol @).",catatan_makalah.docx -> makalah Section 3.1.2 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+ObfuscationRatio,float64,struktur URL,Rasio karakter tersamar terhadap panjang URL.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfLettersInURL,int64,struktur URL,Jumlah huruf di URL.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+LetterRatioInURL,float64,struktur URL,Rasio huruf terhadap panjang URL.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfDegitsInURL,int64,struktur URL,Jumlah digit di URL.,catatan_makalah.docx -> makalah Section 3.1.2 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+DegitRatioInURL,float64,struktur URL,Rasio digit terhadap panjang URL.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfEqualsInURL,int64,struktur URL,Jumlah simbol sama dengan (=) di URL.,perkiraan dari nama kolom; makalah Section 3.1.2 hlm. 5 hanya menyebut simbol khusus secara umum,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfQMarkInURL,int64,struktur URL,Jumlah tanda tanya (?) di URL.,perkiraan dari nama kolom; makalah Section 3.1.2 hlm. 5 hanya menyebut simbol khusus secara umum,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfAmpersandInURL,int64,struktur URL,Jumlah ampersand (&) di URL.,catatan_makalah.docx -> makalah Section 3.1.2 hlm. 5 (disebut sebagai simbol khusus),,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfOtherSpecialCharsInURL,int64,struktur URL,Jumlah karakter khusus lain di URL.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+SpacialCharRatioInURL,float64,struktur URL,Rasio karakter khusus terhadap panjang URL.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+IsHTTPS,int64,struktur URL,0/1: URL memakai protokol HTTPS.,catatan_makalah.docx -> makalah Section 3.1.2 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+LineOfCode,int64,isi halaman,Jumlah baris kode HTML.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+LargestLineLength,int64,isi halaman,Panjang baris terpanjang di HTML; baris sangat panjang dapat mengindikasikan penyamaran kode.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasTitle,int64,isi halaman,0/1: halaman punya tag title.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 5,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+Title,object,teks,Teks judul halaman dari tag title HTML.,perkiraan dari nama kolom dan konteks; makalah menjelaskan HasTitle (hlm. 5) dan memakai teks judul di Algorithm 1 hlm. 7,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+DomainTitleMatchScore,float64,turunan,Skor kecocokan domain dan judul halaman.,perkiraan dari nama kolom; rumus tidak dijelaskan terpisah di makalah,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+URLTitleMatchScore,float64,turunan,Skor kecocokan (0-100) antara kata di Title dan domain akar URL.,catatan_makalah.docx -> makalah Section 3.1.4 hlm. 6; Algorithm 1 hlm. 7,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasFavicon,int64,isi halaman,0/1: halaman punya favicon.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+Robots,int64,isi halaman,Terkait berkas/tag robots.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+IsResponsive,int64,isi halaman,0/1: tata letak responsif.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfURLRedirect,int64,isi halaman,"Terkait redirect URL terdeteksi (refresh, window.location, dan sejenisnya). Makalah menyebutnya jumlah, tetapi di data hanya bernilai 0 dan 1 (hasil notebook 02d).",catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfSelfRedirect,int64,isi halaman,Terkait redirect ke halaman sendiri (perkiraan dari nama kolom). Di data hanya bernilai 0 dan 1 (hasil notebook 02d).,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasDescription,int64,isi halaman,0/1: ada meta tag description.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfPopup,int64,isi halaman,Jumlah perintah pop-up (misalnya window.open).,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfiFrame,int64,isi halaman,Jumlah tag iframe.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasExternalFormSubmit,int64,isi halaman,0/1: formulir mengirim data ke URL eksternal.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasSocialNet,int64,isi halaman,0/1: ada tautan media sosial.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasSubmitButton,int64,isi halaman,0/1: ada tombol kirim di formulir.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasHiddenFields,int64,isi halaman,0/1: ada kolom tersembunyi di formulir.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasPasswordField,int64,isi halaman,0/1: ada kolom kata sandi.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+Bank,int64,isi halaman,0/1: indikator kata kunci/elemen perbankan.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6 (dijelaskan bersama Pay dan Crypto),,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+Pay,int64,isi halaman,0/1: indikator kata kunci/elemen pembayaran.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6 (dijelaskan bersama Bank dan Crypto),,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+Crypto,int64,isi halaman,0/1: indikator kata kunci/elemen kripto.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6 (dijelaskan bersama Bank dan Pay),,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+HasCopyrightInfo,int64,isi halaman,0/1: ada keterangan hak cipta.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfImage,int64,isi halaman,Jumlah elemen gambar.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfCSS,int64,isi halaman,Jumlah berkas/kode CSS.,perkiraan dari nama kolom,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfJS,int64,isi halaman,Jumlah kode/berkas JavaScript.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfSelfRef,int64,isi halaman,Jumlah hyperlink yang merujuk ke halaman sendiri.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfEmptyRef,int64,isi halaman,Jumlah hyperlink kosong.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+NoOfExternalRef,int64,isi halaman,Jumlah hyperlink ke domain eksternal.,catatan_makalah.docx -> makalah Section 3.1.3 hlm. 6,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
+label,int64,target,"Kelas: 0 = Phishing, 1 = Legitimate.",UCI; proposal,,DRAF dari AI; belum dicocokkan ke makalah oleh anggota
